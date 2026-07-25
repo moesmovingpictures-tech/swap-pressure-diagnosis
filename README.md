@@ -36,3 +36,7 @@ A "memory leak" investigation and a "chronic capacity mismatch" investigation lo
 ---
 
 *Real incident from a self-hosted infrastructure project. Numbers are exact, taken directly from the box's own monitoring data at the time of writing.*
+
+---
+
+If this was useful, [a small contribution](https://buy.stripe.com/14AfZjann4JN7AIf9b2wU01) helps keep the infrastructure this came from running. More writeups at [moesmovingpictures-tech](https://github.com/moesmovingpictures-tech).
